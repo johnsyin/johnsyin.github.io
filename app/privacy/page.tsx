@@ -39,11 +39,6 @@ export default function PrivacyPolicy() {
           These tools are single-user, run locally on the owner&apos;s own
           devices, and are not offered as a public service.
         </p>
-        <p className="leading-7 text-zinc-600 dark:text-zinc-400">
-          This website (https://johnsyin.github.io) is a static site hosted on
-          GitHub Pages. It does not set cookies, run analytics, or use any
-          tracking or advertising technologies.
-        </p>
       </section>
 
       <section className="flex flex-col gap-3">
