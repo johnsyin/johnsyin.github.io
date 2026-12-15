@@ -73,16 +73,7 @@ export default function OAuthAppHome() {
       <section className="flex flex-col gap-3">
         <h2 className="text-xl font-semibold tracking-tight">Contact</h2>
         <p className="leading-7 text-zinc-600 dark:text-zinc-400">
-          Questions can be sent to John Syin through{" "}
-          <a
-            href="https://github.com/johnsyin"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-medium text-zinc-950 underline underline-offset-4 dark:text-zinc-50"
-          >
-            github.com/johnsyin
-          </a>
-          .
+          Questions can be sent to John Syin through johnsyin997@gmail.com.
         </p>
       </section>
     </main>
