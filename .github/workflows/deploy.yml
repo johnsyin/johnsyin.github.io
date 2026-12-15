@@ -67,14 +67,16 @@ jobs:
             ${{ runner.os }}-nextjs-${{ hashFiles('**/package-lock.json', '**/yarn.lock') }}-
 
       - name: Install dependencies
-        run: npm ci
+        run: ${{ steps.detect-package-manager.outputs.manager }} ${{ steps.detect-package-manager.outputs.command }}
+        # run: npm ci
 
       - name: Build static site
-        run: npm run build
+        run: ${{ steps.detect-package-manager.outputs.runner }} next build
+        # run: npm run build
 
       # Prevent GitHub Pages from running Jekyll (keeps /_next assets intact).
-      - name: Disable Jekyll
-        run: touch out/.nojekyll
+      # - name: Disable Jekyll
+      #   run: touch out/.nojekyll
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
