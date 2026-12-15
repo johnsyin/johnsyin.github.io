@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy",
+  title: "AJS PA OAuth — Privacy Policy",
   description:
-    "Privacy policy for John Syin's personal tools and private rclone client, including how Google user data is accessed, used, stored, and deleted.",
+    "Privacy policy for AJS PA OAuth, a personal rclone client by John Syin, including how Google user data is accessed, used, stored, and deleted.",
 };
 
 const effectiveDate = "December 15, 2026";
@@ -16,7 +17,7 @@ export default function PrivacyPolicy() {
           Privacy Policy
         </h1>
         <p className="text-sm text-zinc-600 dark:text-zinc-400">
-          Effective date: {effectiveDate}
+          AJS PA OAuth · Effective date: {effectiveDate}
         </p>
       </header>
 
@@ -25,8 +26,8 @@ export default function PrivacyPolicy() {
           1. Overview
         </h2>
         <p className="leading-7 text-zinc-600 dark:text-zinc-400">
-          This privacy policy covers the personal tools and applications of John
-          Syin (&quot;the tools&quot;), including a privately configured{" "}
+          This privacy policy covers AJS PA OAuth (&quot;the app&quot;), a
+          privately configured{" "}
           <a
             href="https://rclone.org/"
             target="_blank"
@@ -36,8 +37,8 @@ export default function PrivacyPolicy() {
             rclone
           </a>{" "}
           client used to back up and sync the owner&apos;s own Google Drive.
-          These tools are single-user, run locally on the owner&apos;s own
-          devices, and are not offered as a public service.
+          The app is single-user, runs locally on the owner&apos;s own
+          devices, and is not offered as a public service.
         </p>
       </section>
 
@@ -46,8 +47,8 @@ export default function PrivacyPolicy() {
           2. Google user data we access
         </h2>
         <p className="leading-7 text-zinc-600 dark:text-zinc-400">
-          When the owner authorizes the tools through Google OAuth, the tools
-          may access:
+          When the owner authorizes the app through Google OAuth, the app may
+          access:
         </p>
         <ul className="list-disc space-y-2 pl-6 leading-7 text-zinc-600 dark:text-zinc-400">
           <li>
@@ -56,7 +57,7 @@ export default function PrivacyPolicy() {
           </li>
           <li>
             Google Drive files, folders, and metadata that the owner explicitly
-            authorizes the tools to read, create, update, or delete, for the
+            authorizes the app to read, create, update, or delete, for the
             purpose of backing up and syncing the owner&apos;s own files.
           </li>
         </ul>
@@ -90,7 +91,7 @@ export default function PrivacyPolicy() {
           </li>
         </ul>
         <p className="leading-7 text-zinc-600 dark:text-zinc-400">
-          The tools&apos; use and transfer of information received from Google
+          The app&apos;s use and transfer of information received from Google
           APIs adheres to the{" "}
           <a
             href="https://developers.google.com/terms/api-services-user-data-policy"
@@ -113,7 +114,7 @@ export default function PrivacyPolicy() {
           stored locally on the owner&apos;s own devices and, where configured,
           in the owner&apos;s own Google Drive. No Google user data, tokens, or
           credentials are transmitted to, stored on, or processed by this
-          website or any server operated for these tools.
+          website or any server operated for the app.
         </p>
       </section>
 
@@ -169,7 +170,7 @@ export default function PrivacyPolicy() {
           7. Changes to this policy
         </h2>
         <p className="leading-7 text-zinc-600 dark:text-zinc-400">
-          This policy may be updated to reflect changes to the tools or
+          This policy may be updated to reflect changes to the app or
           applicable requirements. Updates will be posted on this page with a
           new effective date.
         </p>
@@ -183,6 +184,15 @@ export default function PrivacyPolicy() {
           .
         </p>
       </section>
+
+      <footer className="border-t border-zinc-200 pt-6 text-sm text-zinc-600 dark:border-zinc-800 dark:text-zinc-400">
+        <Link
+          href="/ajs-pa-oauth/"
+          className="transition-colors hover:text-zinc-950 dark:hover:text-zinc-50"
+        >
+          ← AJS PA OAuth
+        </Link>
+      </footer>
     </main>
   );
 }
